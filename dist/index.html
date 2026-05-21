@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile Ogr</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-100 font-sans">
+    <nav
+      class="bg-gradient-to-r from-blue-950 to-black text-white px-6 py-4 relative"
+    >
+      <div class="max-w-7xl mx-auto flex justify-between items-center">
+        <h1 class="text-2xl font-bold">
+          My<span class="text-blue-500">Profile</span>
+        </h1>
+
+        <ul class="hidden md:flex gap-8 text-sm font-medium">
+          <li><a href="#home" class="hover:text-blue-400">Home</a></li>
+          <li><a href="#about" class="hover:text-blue-400">About</a></li>
+          <li><a href="#skills" class="hover:text-blue-400">Skills</a></li>
+          <li>
+            <a href="#portfolio" class="hover:text-blue-400">Portfolio</a>
+          </li>
+          <li><a href="#contact" class="hover:text-blue-400">Contact</a></li>
+        </ul>
+
+        <button id="menu-btn" class="md:hidden text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden absolute top-16 right-0 w-1/2 bg-blue-950 shadow-lg rounded-bl-2xl p-6 z-50"
+      >
+        <ul class="flex flex-col gap-6 text-center font-medium">
+          <li>
+            <a href="#home" class="hover:text-blue-400">Home</a>
+          </li>
+
+          <li>
+            <a href="#about" class="hover:text-blue-400">About</a>
+          </li>
+
+          <li>
+            <a href="#skills" class="hover:text-blue-400">Skills</a>
+          </li>
+
+          <li>
+            <a href="#portfolio" class="hover:text-blue-400">Portfolio</a>
+          </li>
+
+          <li>
+            <a href="#contact" class="hover:text-blue-400">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+
+    <main>
+      <section id="home" class="bg-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="text-4xl font-bold text-gray-800 mb-2">Hi, I'm</h2>
+            <h1 class="text-6xl font-extrabold text-blue-950 mb-4">
+              Hamza Hidayat
+            </h1>
+            <h3 class="text-3xl text-blue-500 font-bold mb-4">Web Developer</h3>
+
+            <p class="text-gray-600 text-lg leading-8 mb-6">
+              I create responsive and beautiful websites using HTML, Tailwind
+              CSS and React.
+            </p>
+
+            <div class="flex gap-4 mb-6">
+              <a href="../files/Hamza Hidayat CV 2025 . 12 .11.docx" download>
+                <button
+                  class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
+                >
+                  Download CV
+                </button>
+              </a>
+
+              <a
+                href="#contact"
+                class="border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white px-6 py-3 rounded-lg font-semibold transition duration-300"
+                >Contact me</a
+              >
+            </div>
+
+            <div class="flex gap-4 text-xl text-blue-950">
+              <a
+                href="https://www.facebook.com/share/1RTvjio6CQ/"
+                class="w-10 h-10 rounded-full border flex items-center justify-center hover:bg-blue-500 hover:text-white transition duration-300"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border flex items-center justify-center hover:bg-blue-500 hover:text-white transition duration-300"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/hamza-hidayat-491472254?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                class="w-10 h-10 rounded-full border flex items-center justify-center hover:bg-blue-500 hover:text-white transition duration-300"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+
+              <a
+                href="https://github.com/hamza-hidayat"
+                class="w-10 h-10 rounded-full border flex items-center justify-center hover:bg-blue-500 hover:text-white transition duration-300"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="flex justify-center">
+            <div class="relative">
+              <div
+                class="absolute -top-5 -right-5 w-72 h-72 bg-blue-200 rounded-full"
+              ></div>
+
+              <img
+                src="../images/profile image.jpg"
+                alt="Profile"
+                class="relative z-10 w-80 h-80 object-cover rounded-full border-8 border-white shadow-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="bg-gray-50 py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <img
+              src="../images/about me.png"
+              alt="About"
+              class="rounded-2xl shadow-lg w-full"
+            />
+          </div>
+
+          <div>
+            <h2 class="text-4xl font-bold text-blue-950 mb-6">About Me</h2>
+
+            <div class="w-20 h-1 bg-blue-500 mb-6"></div>
+
+            <p class="text-gray-700 leading-8 text-lg mb-4">
+              I am a passionate web developer. I love to create beautiful and
+              user-friendly websites.
+            </p>
+
+            <p class="text-gray-700 leading-8 text-lg">
+              I am always eager to learn new technologies and improve my skills.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="bg-white py-16 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+          <h2 class="text-4xl font-bold text-blue-950 mb-3">Skills</h2>
+          <div class="w-24 h-1 bg-blue-500 mx-auto mb-12"></div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div
+              class="bg-gray-100 rounded-2xl p-8 shadow hover:shadow-xl transition duration-300"
+            >
+              <i class="fab fa-html5 text-6xl text-orange-500 mb-4"></i>
+              <h3 class="text-2xl font-bold">HTML</h3>
+            </div>
+
+            <div
+              class="bg-gray-100 rounded-2xl p-8 shadow hover:shadow-xl transition duration-300"
+            >
+              <i class="fab fa-css3-alt text-6xl text-blue-500 mb-4"></i>
+              <h3 class="text-2xl font-bold">CSS</h3>
+            </div>
+
+            <div
+              class="bg-gray-100 rounded-2xl p-8 shadow hover:shadow-xl transition duration-300"
+            >
+              <i class="fab fa-js text-6xl text-yellow-400 mb-4"></i>
+              <h3 class="text-2xl font-bold">JavaScript</h3>
+            </div>
+
+            <div
+              class="bg-gray-100 rounded-2xl p-8 shadow hover:shadow-xl transition duration-300"
+            >
+              <i class="fas fa-wind text-6xl text-cyan-500 mb-4"></i>
+              <h3 class="text-2xl font-bold">Tailwind</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="bg-gray-50 py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+          <h2 class="text-4xl font-bold text-center text-blue-950 mb-3">
+            Portfolio
+          </h2>
+          <div class="w-24 h-1 bg-blue-500 mx-auto mb-12"></div>
+
+          <div class="grid md:grid-cols-4 gap-6">
+            <div
+              class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition duration-300"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=900&auto=format&fit=crop"
+                class="h-48 w-full object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-xl font-bold">Project One</h3>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition duration-300"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=900&auto=format&fit=crop"
+                class="h-48 w-full object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-xl font-bold">Project Two</h3>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition duration-300"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=900&auto=format&fit=crop"
+                class="h-48 w-full object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-xl font-bold">Project Three</h3>
+              </div>
+            </div>
+
+            <div
+              class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition duration-300"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=900&auto=format&fit=crop"
+                class="h-48 w-full object-cover"
+              />
+              <div class="p-4 text-center">
+                <h3 class="text-xl font-bold">Project Four</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="bg-white py-16 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+          <h2 id="#Contact" class="text-4xl font-bold text-blue-950 mb-3">
+            Contact
+          </h2>
+          <div class="w-24 h-1 bg-blue-500 mx-auto mb-12"></div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-gray-100 p-8 rounded-2xl shadow">
+              <i class="fas fa-envelope text-4xl text-blue-500 mb-4"></i>
+              <!-- <p class="text-lg font-medium">hamzasamim2017@gmail.ocm</p> -->
+              <br />
+              <a
+                href="mailto:hamzasamim2017@gmail.com"
+                class="text-lg font-medium hover:text-blue-500"
+              >
+                hamzasamim2017@gmail.com
+              </a>
+            </div>
+
+            <div class="bg-gray-100 p-8 rounded-2xl shadow">
+              <i class="fas fa-phone text-4xl text-blue-500 mb-4"></i>
+              <p class="text-lg font-medium">+93 784 82 3772</p>
+            </div>
+
+            <div class="bg-gray-100 p-8 rounded-2xl shadow">
+              <i class="fas fa-location-dot text-4xl text-blue-500 mb-4"></i>
+              <p class="text-lg font-medium">Kabul, Afghanistan</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="bg-gradient-to-r from-blue-950 to-black text-white text-center py-5"
+    >
+      <p>© <span id="year"></span> Hamza Hidayat. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
